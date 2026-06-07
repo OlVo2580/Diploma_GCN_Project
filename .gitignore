@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+cache/
+data/
+*.pt
+*.pth
+*.pkl
+.vscode/
+.idea/
